@@ -4,16 +4,17 @@
 
 I build software that helps people make decisions from data. My projects explore questions like when to reorder stock, which groceries to use first and how to tell when a prediction is too good to be true. I also teach students to build robots with Arduino and ESP32.
 
-## Featured project · [SmartGrocery](https://github.com/pazhayattilAvin/SmartGrocery)
+## Featured project · [SentinelX](https://github.com/pazhayattilAvin/SentinelX)
 
-A household grocery planner that brings expiry dates, spending and waste into one dashboard. I built the interface with React and the API with FastAPI. The project includes a sample household so you can explore the reports without entering personal data.
+Which machine should you inspect first? I built SentinelX to rank industrial equipment by estimated failure risk over the next 24 hours. In the [live demo](https://sentinelx-avin.onrender.com/), you can compare six sensor readings across a simulated fleet of 20 machines and turn an alert into an inspection task.
 
-[![SmartGrocery dashboard with inventory counts, expiring items, a monthly budget and a waste trend](https://raw.githubusercontent.com/pazhayattilAvin/SmartGrocery/main/dashboard.jpg)](https://github.com/pazhayattilAvin/SmartGrocery#screenshots)
+[![SentinelX fleet overview showing machine risk estimates and temperature trends](https://raw.githubusercontent.com/pazhayattilAvin/SentinelX/main/docs/screenshots/fleet-overview.jpg)](https://github.com/pazhayattilAvin/SentinelX#screenshots)
 
 ## More projects
 
 | Project | What you can explore | Tools |
 | --- | --- | --- |
+| [SmartGrocery](https://github.com/pazhayattilAvin/SmartGrocery) | Track grocery spending, expiry dates and food waste in a sample household. | React, FastAPI, PostgreSQL |
 | [Inventory replenishment](https://github.com/pazhayattilAvin/oracle-scm-inventory-replenishment-agent) | See how demand and delivery time turn a stock shortfall into a suggested order quantity in a simulation. | Python, pandas, CrewAI |
 | [NexHire](https://github.com/pazhayattilAvin/NexHire---AI-powered-resume-parsing) | Follow a job posting from the recruiter’s editor to the candidate dashboard. Resume parsing uses demo data. | TypeScript, React, Prisma |
 | [MindMate](https://github.com/pazhayattilAvin/MindMate) | Record a mood, review the history chart and revisit journal entries stored on the device. | React Native, Expo |
